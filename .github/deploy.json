@@ -1,0 +1,6 @@
+{
+  "domain": "v2.saftapologetics.com",
+  "install": "npx --yes yarn@1.22.22 install --frozen-lockfile --ignore-engines",
+  "build": "npx nuxi generate",
+  "assets": ".output/public"
+}
